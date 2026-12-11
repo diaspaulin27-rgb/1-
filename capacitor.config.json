@@ -1,3 +1,5 @@
 {
- "appId": "com.zanon.onepercent", 
- "appName": "1
+"appId": "com.zanon.onepercent",
+"appName": "1",
+"webDir": "www"
+}
